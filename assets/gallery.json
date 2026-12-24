@@ -1,0 +1,26 @@
+[
+  {
+    "title": "تركيب غرفة نوم رئيسية",
+    "category": "غرف نوم",
+    "image": "./assets/gallery/work-01.jpg",
+    "alt": "تركيب غرفة نوم رئيسية في الخرج"
+  },
+  {
+    "title": "ضبط دولاب جرار",
+    "category": "دواليب",
+    "image": "./assets/gallery/work-02.jpg",
+    "alt": "ضبط دولاب جرار في حي الخزامى"
+  },
+  {
+    "title": "تجميع وحدة إيكيا",
+    "category": "إيكيا",
+    "image": "./assets/gallery/work-03.jpg",
+    "alt": "تجميع أثاث إيكيا في حي الفيصلية"
+  },
+  {
+    "title": "صيانة باب خشبي",
+    "category": "أبواب",
+    "image": "./assets/gallery/work-04.jpg",
+    "alt": "صيانة باب خشبي في حي السلام"
+  }
+]
